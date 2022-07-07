@@ -1,5 +1,6 @@
 Welcome to the hello-world wiki!
-# let us wright something
+# learn git from zero
+[基本概念](https://breezegroup.co.jp/202102/vscode-github-windows/)
 
 test> > 
 ## hello
